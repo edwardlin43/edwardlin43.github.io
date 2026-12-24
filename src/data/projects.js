@@ -61,6 +61,172 @@ export const projects = [
       "Designed, developed, and tested a lightweight, high-precision end-effector for the Quanser Q-Arm to automate warehouse package handling",
     image: `${basePath}projects/End-Effector.png`,
     tags: ["CAD", "Python", "McMaster"],
+    gallery: [
+      {
+        image: `${basePath}projects/End-Effector.png`,
+        caption: "Final CAD design for the end-effector mechanism.",
+      },
+      {
+        image:
+          "https://tricky-havarti-5bc.notion.site/image/attachment%3A1e9d9031-1e0d-4b22-a23a-6807b80845bc%3APXL_20251230_0136321513.jpg?table=block&id=307bd76b-1e9f-8156-a1cc-e12f62ec8a6f&spaceId=337bd76b-1e9f-81fe-be66-0003a6371a38&width=1770&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl",
+        caption: "Fabricated mechanism and test setup (shared by my project teammate).",
+      },
+      {
+        image:
+          "https://tricky-havarti-5bc.notion.site/image/attachment%3A814d0f3e-d833-4c3e-baab-e2472beed768%3Aimage.png?table=block&id=307bd76b-1e9f-81f6-b97a-d92a13459e6d&spaceId=337bd76b-1e9f-81fe-be66-0003a6371a38&width=1770&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl",
+        caption: "Assembly and mechanism detail used during project documentation.",
+      },
+      {
+        image:
+          "https://tricky-havarti-5bc.notion.site/image/attachment%3Aaf32cd1c-2dbe-4a79-93f5-9a9c1dd9140f%3Aimage.png?table=block&id=307bd76b-1e9f-817b-be60-d307f99650b9&spaceId=337bd76b-1e9f-81fe-be66-0003a6371a38&width=1770&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl",
+        caption: "One stage of the mechanism design and CAD progression.",
+      },
+      {
+        image:
+          "https://tricky-havarti-5bc.notion.site/image/attachment%3Abd07f47f-af88-4ffd-a540-a4e4a95d2d55%3Aimage.png?table=block&id=307bd76b-1e9f-8125-bd87-c07a17eb04cc&spaceId=337bd76b-1e9f-81fe-be66-0003a6371a38&width=1770&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl",
+        caption: "Refined CAD stage in the mechanism's design progression.",
+      },
+      {
+        image:
+          "https://tricky-havarti-5bc.notion.site/image/attachment%3A05f4bf88-390c-46d2-9db2-d271cd2665fe%3Aimage.png?table=block&id=307bd76b-1e9f-8173-9912-e95d2be4390e&spaceId=337bd76b-1e9f-81fe-be66-0003a6371a38&width=1770&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl",
+        caption: "Later CAD revision showing changes made during refinement.",
+      },
+      {
+        image:
+          "https://tricky-havarti-5bc.notion.site/image/attachment%3A23f463ea-d5bf-4c97-8e47-296568862f2f%3Aimage.png?table=block&id=307bd76b-1e9f-8154-bd3e-edfc8da2076c&spaceId=337bd76b-1e9f-81fe-be66-0003a6371a38&width=1770&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl",
+        caption: "Further CAD iteration in the documented design process.",
+      },
+      {
+        image:
+          "https://tricky-havarti-5bc.notion.site/image/attachment%3A8ad988b0-6842-4324-849e-c9604c616db9%3Aimage.png?table=block&id=307bd76b-1e9f-819e-8275-dc8201f5864f&spaceId=337bd76b-1e9f-81fe-be66-0003a6371a38&width=1770&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl",
+        caption: "Final CAD view used in project documentation.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Project Narrative",
+        paragraphs: [
+          "Our team was tasked with designing a robotic end-effector system for warehouse automation using the Quanser Q-Arm. The goal was to reduce manual labor while improving the safety and reliability of package handling.",
+          "We developed a lightweight, precise mechanism together with an integrated Python system for identifying, processing, and gripping objects of different shapes. The system included barcode scanning, product verification, order processing, and coordinate-based arm movement.",
+          "The project ran from October 7 to December 2, 2025. The Q-Arm successfully picked up a majority of the test objects, and the Python program operated smoothly without errors.",
+        ],
+      },
+      {
+        heading: "Design and System",
+        paragraphs: [
+          "The mechanical design was developed as a rack-and-pinion robotic end-effector. CAD models were refined against the project constraints, including keeping the mechanism under 100 g, improving durability, and increasing grip strength.",
+          "Mechanical and software components were tested repeatedly as the system came together. Barcode and product-processing functions were integrated with the order workflow and coordinate-based Q-Arm movement.",
+        ],
+      },
+      {
+        heading: "Team and Personal Contributions",
+        paragraphs: [
+          "The team designed and refined a rack-and-pinion robotic end-effector. CAD revisions addressed the 100 g constraint, durability, and grip strength, while repeated mechanical and software testing was used to improve object handling and interface performance.",
+        ],
+        items: [
+          "Developed and implemented lookup_products(), allowing barcode input to be matched against a CSV product database.",
+          "Tested and debugged the combined individual and main functions, including Q-Arm motion.",
+        ],
+      },
+      {
+        heading: "Reflection",
+        paragraphs: [
+          "A significant setback occurred when the Q-Arm coordinates became misaligned and could no longer pick up objects. At first, we assumed the error was in our code and began rewriting and adjusting coordinates. We later found that the arm had been accidentally shifted, making all coordinate-based movement inaccurate.",
+          "The project taught me to pause and assess a situation before making major changes during testing. Considering alternative explanations can use time and resources more effectively. Identifying the physical issue sooner would have given the team more time to test additional objects and potentially improve the mechanism's overall success.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "accessible-storage-apparatus",
+    title: "Accessible Storage Apparatus",
+    description:
+      "Designed and iterated a wheelchair-compatible storage system for a client with limited dexterity.",
+    image: `${basePath}projects/Storage-Apparatus-Isometric.png`,
+    tags: ["Design", "Prototyping", "Accessibility", "McMaster"],
+    gallery: [
+      {
+        image: `${basePath}projects/Storage-Apparatus-Isometric.png`,
+        caption: "Final Project Isometric View",
+      },
+      {
+        image: `${basePath}projects/Storage-Apparatus-Mind-Map.png`,
+        caption: "Mind Map",
+      },
+      {
+        image: `${basePath}projects/Storage-Apparatus-Dimensioned-Drawing.png`,
+        caption: "Final Prototype Dimensioned Drawing",
+      },
+      {
+        image: `${basePath}projects/Storage-Apparatus-Initial-Concept-Sketch.png`,
+        caption: "Initial Concept Sketch",
+      },
+      {
+        image: `${basePath}projects/Storage-Apparatus-Initial-Concept-Sketch-1.png`,
+        caption: "Initial Concept Sketch",
+      },
+      {
+        image: `${basePath}projects/Storage-Apparatus-Initial-Concept-Sketch-2.png`,
+        caption: "Initial Concept Sketch",
+      },
+      {
+        image: `${basePath}projects/Storage-Apparatus-Initial-Prototype.png`,
+        caption: "Initial Prototype",
+      },
+      {
+        image: `${basePath}projects/Storage-Apparatus-Refined-Prototype.png`,
+        caption: "Refined Prototype",
+      },
+      {
+        image: `${basePath}projects/Storage-Apparatus-Top-View.png`,
+        caption: "Final Prototype Top View",
+      },
+    ],
+    sections: [
+      {
+        heading: "Project Summary",
+        paragraphs: [
+          "Our team was tasked with developing an engineered storage solution that would improve a client's daily living. The project followed a structured design process that included problem framing, ideation, prototyping, testing, feedback, and iteration.",
+          "The refined problem was to create a storage system that allowed a client with limited dexterity to access their belongings more easily. The system needed to fit the wheelchair, remain secure and accessible, be lightweight and durable, and be usable regardless of where the client traveled.",
+        ],
+      },
+      {
+        heading: "Objectives and Constraints",
+        paragraphs: [
+          "Accessibility, security, low weight, durability, and cost were the primary objectives. The design needed to improve access without making valuables too easy for others to reach, while avoiding added weight that could affect wheelchair comfort or movement.",
+          "Size was an important constraint: the storage apparatus could not interfere with the spaces the client regularly moved through. The project ran from January to April 2026.",
+        ],
+      },
+      {
+        heading: "Problem Framing",
+        paragraphs: [
+          "The team began by sharing and analyzing client notes, defining objectives and constraints, and developing a refined problem statement. Early sketches helped visualize possible directions before the team committed to a prototype.",
+          "My individual contributions included creating client notes, researching existing solutions and patents, and developing initial concept sketches.",
+        ],
+      },
+      {
+        heading: "Prototype Iteration",
+        paragraphs: [
+          "The team developed several low-fidelity concepts and evaluated them against the design objectives using a decision matrix. Peer feedback and a design review with the TA informed the next prototype revisions.",
+          "I developed my own low-fidelity prototype and a preliminary testing plan based on team objectives and metrics. I also contributed to design evaluation, gave feedback on teammates' prototypes, presented concepts during the design review, and helped build and modify the refined prototype.",
+        ],
+      },
+      {
+        heading: "Final Prototype and Testing",
+        paragraphs: [
+          "The team developed a final plywood-based prototype after feedback and testing exposed weaknesses in an earlier duffel-bag implementation. The final design was more rigid and provided a more reliable basis for the locking and storage concept.",
+          "We finalized the objectives, constraints, and testing plan, then executed tests and compared results with expectations. I contributed to refining the testing methods, participated in the design-review presentation, and assisted with test execution and documentation.",
+        ],
+      },
+      {
+        heading: "Reflection",
+        paragraphs: [
+          "A major turning point came when an initially successful cardboard prototype was adapted to a duffel bag. The flexible bag shifted the mechanism unpredictably and made the locking behavior unreliable. Although I had concerns about the material change, I did not raise them clearly enough at the time.",
+          "After the failure, the team reconsidered earlier directions and moved toward a structurally rigid plywood solution. The experience showed me that early testing success can be misleading when it does not represent realistic use conditions.",
+          "I learned to communicate concerns early, test closer to the final use case, and treat material behavior as a core design factor rather than an implementation detail. Confident communication and realistic testing will be especially important as I work under time constraints in future engineering projects.",
+        ],
+      },
+    ],
   },
   {
     slug: "lunar-ice-recovery-rover",
