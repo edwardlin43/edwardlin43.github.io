@@ -1,4 +1,5 @@
 import { ArrowLeft, ExternalLink } from "lucide-react"
+import { useEffect } from "react"
 import { Link, useParams } from "react-router-dom"
 import { StarBackground } from "@/components/StarBackground"
 import { ThemeToggle } from "@/components/ThemeToggle"
@@ -8,6 +9,10 @@ import { NotFound } from "./NotFound"
 export const ProjectPage = () => {
   const { slug } = useParams()
   const project = projects.find((item) => item.slug === slug)
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" })
+  }, [slug])
 
   if (!project) {
     return <NotFound />
@@ -20,7 +25,7 @@ export const ProjectPage = () => {
 
       <main className="relative z-10 mx-auto max-w-5xl px-4 py-16 text-left md:py-24">
         <Link
-          to="/"
+          to="/#projects"
           className="mb-8 inline-flex items-center gap-2 text-foreground/80 transition-colors hover:text-primary"
         >
           <ArrowLeft size={18} />
@@ -68,6 +73,57 @@ export const ProjectPage = () => {
                   </a>
                 ))}
               </div>
+            )}
+
+            {project.timeline?.length > 0 && (
+              <section className="mt-10">
+                <h2 className="mb-6 border-b border-border pb-2 text-2xl font-semibold">
+                  Project Timeline
+                </h2>
+                <div className="relative">
+                  <span className="absolute bottom-0 left-3 top-0 w-px bg-border md:left-1/2" />
+                  {project.timeline.map((event, index) => (
+                    <div
+                      key={event.date}
+                      className="relative pb-10 md:grid md:grid-cols-2 md:gap-x-16"
+                    >
+                      <span className="absolute left-1 top-5 h-3 w-3 -translate-x-1/2 rounded-full border-2 border-card bg-primary md:left-1/2" />
+                      <details
+                        className={`group ml-8 rounded-lg border border-border bg-background/60 shadow-xs md:ml-0 md:w-full ${
+                          index % 2 === 0 ? "md:col-start-1" : "md:col-start-2"
+                        }`}
+                      >
+                        <summary className="cursor-pointer list-none p-5">
+                          <div className="mb-2 flex items-center justify-between gap-3">
+                            <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                              {event.date}
+                            </p>
+                            <span
+                              aria-hidden="true"
+                              className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-lg leading-none text-muted-foreground"
+                            >
+                              +
+                            </span>
+                          </div>
+                          <h3 className="text-lg font-semibold">{event.title}</h3>
+                        </summary>
+                        <div className="border-t border-border px-5 pb-5 pt-4">
+                          <ul className="list-disc space-y-2 pl-5 text-sm text-muted-foreground">
+                            {event.items.map((item) => (
+                              <li key={item}>{item}</li>
+                            ))}
+                          </ul>
+                          {project.imageSlots?.[index] && (
+                            <div className="mt-5 flex aspect-[16/10] items-center justify-center rounded-md border-2 border-dashed border-border bg-secondary/20 px-4 text-center text-sm text-muted-foreground">
+                              {project.imageSlots[index]}
+                            </div>
+                          )}
+                        </div>
+                      </details>
+                    </div>
+                  ))}
+                </div>
+              </section>
             )}
 
             {project.gallery?.length > 0 && (

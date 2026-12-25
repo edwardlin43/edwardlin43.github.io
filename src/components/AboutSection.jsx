@@ -18,16 +18,14 @@ export const AboutSection = () => {
             </h3>
 
             <p className="text-muted-foreground">
-              As I enter my second year of university, I have a strong curiousity and drive to learn, leaving first 
-              year with an 11.4 GPA. Along with my strength in academics, I have also partaken in technical teams such 
-              as the McMaster Chem-E-Car Propulsion Team and plan to gain more experience through different teams and clubs. 
+              Now in my 2nd year of university, I'm leaving first 
+              year with an 11.4/12 GPA. Outside of the classroom, I have also partaken in technical teams such 
+              as the McMaster Chem-E-Car Propulsion Team, working on a car powered by a hydrogen fuel cell.
             </p>
 
-            <p className="text-muted-foreground">
-              I'm extremely passionate about creating elegant solutions to complex 
-              problems, constantly finding new technologies to learn, whether it be 
-              learning a new coding language or picking up a new productive 
-              hobby.
+            <p>  
+              I'm most interested in problems where software meets hardware. When I don't know a tool or language yet, 
+              I learn it by building! 
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -66,9 +64,10 @@ export const AboutSection = () => {
                       <User className="h-6 w-6 text-primary"/>
                     </div>
                     <div className="text-left">
-                        <h4 className="font-semibold text-lg">Social Life</h4>
+                        <h4 className="font-semibold text-lg">Beyond the Classroom</h4>
                         <p className="text-muted-foreground">
-                         Actively involved in campus activities and community service, fostering meaningful connections and contributing to a vibrant social environment.   
+                         You'll find me at design competitions and on technical teams. 
+                         In 2026, my team for the McMaster Engineering Competition reached top five with a lunar ice recovery rover!   
                         </p>
                     </div>
                 </div>
@@ -81,7 +80,9 @@ export const AboutSection = () => {
                     <div className="text-left">
                         <h4 className="font-semibold text-lg">Work Ethic</h4>
                         <p className="text-muted-foreground">
-                         Continuously striving for excellence in all endeavors, demonstrating a strong work ethic and dedication to achieving goals with integrity and professionalism.
+                         Continuously striving for excellence in all endeavors, 
+                         demonstrating a strong work ethic and dedication to achieving goals with 
+                         integrity and professionalism.
                         </p>
                     </div>
                 </div>

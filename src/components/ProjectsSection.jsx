@@ -1,9 +1,23 @@
-import { ExternalLink } from "lucide-react"
-import { ArrowRight } from "lucide-react"
+import { useState } from "react"
+import { ArrowRight, ExternalLink } from "lucide-react"
 import { Link } from "react-router-dom"
 import { projects } from "@/data/projects"
+import { cn } from "@/lib/utils"
+
+const categories = [
+  "all",
+  "clubs and teams",
+  "course work",
+  "personal projects",
+]
 
 export const ProjectsSection = () => {
+  const [activeCategory, setActiveCategory] = useState("all")
+  const filteredProjects =
+    activeCategory === "all"
+      ? projects
+      : projects.filter((project) => project.category === activeCategory)
+
   return (
     <section id="projects" className="py-24 px-4 relative">
       <div className="container mx-auto max-w-5xl">
@@ -12,11 +26,32 @@ export const ProjectsSection = () => {
           Featured <span className="text-primary"> Projects </span>
         </h2>
 
+        <div className="mb-12 flex flex-wrap justify-center gap-4">
+          {categories.map((category) => (
+            <button
+              key={category}
+              type="button"
+              onClick={() => setActiveCategory(category)}
+              className={cn(
+                "rounded-full px-5 py-2 capitalize transition-colors duration-300",
+                activeCategory === category
+                  ? "bg-primary text-primary-foreground"
+                  : "bg-secondary/70 text-foreground hover:bg-secondary"
+              )}
+            >
+              {category}
+            </button>
+          ))}
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projects.map((project) => (
+          {filteredProjects.map((project) => (
               <div
                 key={project.slug}
-                className="group flex flex-col bg-card rounded-lg overflow-hidden shadow-xs card-hover"
+                className={cn(
+                  "group flex flex-col bg-card rounded-lg overflow-hidden shadow-xs card-hover",
+                  project.slug === "blink-to-brain" && "lg:col-span-3"
+                )}
               >
                 <div className="h-48 overflow-hidden">
                   <img 

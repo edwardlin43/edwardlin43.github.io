@@ -4,6 +4,7 @@ export const projects = [
   {
     slug: "mcmaster-chem-e-car",
     title: "McMaster Chem-E-Car",
+    category: "clubs and teams",
     description:
       "Designed and tested a hydrogen fuel-cell car with a turbidity-based stopping system and rack-and-pinion steering.",
     image: `${basePath}projects/Chem-E-Car.jpg`,
@@ -57,6 +58,7 @@ export const projects = [
   {
     slug: "robotic-arm-end-effector",
     title: "Robotic Arm End-Effector",
+    category: "course work",
     description:
       "Designed, developed, and tested a lightweight, high-precision end-effector for the Quanser Q-Arm to automate warehouse package handling",
     image: `${basePath}projects/End-Effector.png`,
@@ -140,6 +142,7 @@ export const projects = [
   {
     slug: "accessible-storage-apparatus",
     title: "Accessible Storage Apparatus",
+    category: "course work",
     description:
       "Designed and iterated a wheelchair-compatible storage system for a client with limited dexterity.",
     image: `${basePath}projects/Storage-Apparatus-Isometric.png`,
@@ -229,8 +232,69 @@ export const projects = [
     ],
   },
   {
+    slug: "blink-to-brain",
+    title: "Blink to Brain: Building from Scratch",
+    category: "personal projects",
+    description:
+      "A personal electronics journey from simple LED control to motor actuation and the foundations of an autonomous robot.",
+    image: `${basePath}projects/Blink-to-Brain.svg`,
+    tags: ["Arduino", "Electronics", "PWM", "Motor Control"],
+    imageSlots: [
+      "Image or video placeholder — Session 1",
+      "Image or video placeholder — Session 2",
+      "Image or video placeholder — Session 3",
+    ],
+    timeline: [
+      {
+        date: "Session 1",
+        title: "Building a foundation with LEDs and buttons",
+        items: [
+          "Programmed an LED to smoothly fade on and off.",
+          "Experimented with several blink frequencies to understand timing.",
+          "Used button input in software to determine whether the LED should turn on or off.",
+          "Practiced writing and using basic functions.",
+        ],
+      },
+      {
+        date: "Session 2",
+        title: "Connecting Analog Input to Output with a Potentiometer",
+        items: [
+          "Read analog values from a potentiometer.",
+          "Used potentiometer input to vary LED behavior.",
+          "Mapped potentiometer readings to motor control.",
+        ],
+      },
+      {
+        date: "Session 3",
+        title: "Understanding motor control with a TB6612FNG",
+        items: [
+          "Used a TB6612FNG H-Bridge motor driver to interface with a DC motor.",
+          "Controlled motor speed through PWM signals.",
+          "Used the H-Bridge to reverse motor direction.",
+          "Controlled motor output through keyboard input.",
+        ],
+      },
+    ],
+    sections: [
+      {
+        heading: "Project Goal",
+        paragraphs: [
+          "Blink to Brain is my personal project to learn electronics and autonomous robotics from the ground up. The goal is to build intuition one system at a time: LEDs and buttons first, then analog input and motor control, with the longer-term goal of creating an autonomous moving robot.",
+          "Rather than starting with a complete robot, this project focuses on understanding the individual components and behaviors that make motion and control possible.",
+        ],
+      },
+      {
+        heading: "Why it Matters",
+        paragraphs: [
+          "This project is helping me move from following instructions to understanding how signals, code, and hardware interact. Each milestone provides a building block for later robot behaviors such as sensing, deciding, and actuating.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "lunar-ice-recovery-rover",
     title: "Lunar Ice Recovery Rover",
+    category: "personal projects",
     description:
       "A rover-based concept for extracting water from lunar ice by drilling, heating ice-bearing regolith, and capturing the resulting vapor.",
     image: `${basePath}projects/Lunar-Ice-Rover-Front.png`,
@@ -309,3 +373,11 @@ export const projects = [
     ],
   },
 ]
+
+const blinkToBrainIndex = projects.findIndex(
+  (project) => project.slug === "blink-to-brain"
+)
+
+if (blinkToBrainIndex > 0) {
+  projects.unshift(projects.splice(blinkToBrainIndex, 1)[0])
+}

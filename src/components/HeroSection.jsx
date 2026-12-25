@@ -9,21 +9,18 @@ export const HeroSection = () => {
       <div className="container max-w-4xl mx-auto text-center z-10">
         <div className="space-y-6">
           <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
-            <span className="opacity-0 animate-fade-in-delay-1">Hi, my name is </span>
+            <span className="opacity-0 animate-fade-in-delay-1">Hi, I'm </span>
             <span className="text-primary opacity-0 animate-fade-in-delay-2">
               {" "}
-              Edward Kairui 
+              Edward.  
             </span>
             <span className="text-gradient ml-2 opacity-0 animate-fade-in-delay-3">
               {" "}
-              Lin
             </span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-4">
-            I am a computer engineering student at McMaster University with a passion 
-            for innovation and creativity. I built this website to showcase my 
-            achievements and experience I have gained throughout my journey as an engineer.
+          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-4">
+            I am a computer engineering student at McMaster University. From first-year prototypes to whatever comes next, this is my engineering logbook. Follow along!
           </p>
 
           <div className="pt-4 opacitiy-0 animate-fade-in-delay-4">
