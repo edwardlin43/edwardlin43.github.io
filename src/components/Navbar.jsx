@@ -1,6 +1,7 @@
 import { cn } from "@/lib/utils";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const navItems = [
     {name: "Home", href: "#hero"},
@@ -9,6 +10,8 @@ const navItems = [
     {name: "Skills", href: "#skills"},
     {name: "Contact", href: "#contact"},
 ];
+
+const notesItem = { name: "Notes and Resources", to: "/school-notes" };
 
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -50,6 +53,12 @@ export const Navbar = () => {
               {item.name}
             </a>
           ))}
+          <Link
+            to={notesItem.to}
+            className="text-foreground/80 hover:text-primary transition-colors duration-300"
+          >
+            {notesItem.name}
+          </Link>
         </div>
 
         {/* mobile nav */}
@@ -82,6 +91,13 @@ export const Navbar = () => {
                 {item.name}
               </a>
             ))}
+            <Link
+              to={notesItem.to}
+              className="text-foreground/80 hover:text-primary transition-colors duration-300"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              {notesItem.name}
+            </Link>
           </div>
         </div>
       </div>

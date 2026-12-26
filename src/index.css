@@ -64,15 +64,15 @@
 
 @layer base {
   :root {
-    --background: 210 40% 98%;
+    --background: 42 45% 97%;
     --foreground: 222 47% 11%;
 
-    --card: 0 0% 100%;
-    
-    --primary: 250 47% 60%;
+    --card: 38 55% 99%;
+
+    --primary: 199 89% 48%;
     --primary-foreground: 210 40% 98%;
 
-    --border: 214 32% 91%;
+    --border: 220 24% 86%;
   }
 
   .dark {
@@ -99,6 +99,13 @@
     @apply bg-background text-foreground transition-colors duration-300;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
+
+  :root body {
+    background-image:
+      radial-gradient(circle at 12% 18%, hsla(199, 89%, 68%, 0.22), transparent 28rem),
+      radial-gradient(circle at 88% 12%, hsla(38, 90%, 70%, 0.20), transparent 24rem),
+      radial-gradient(circle at 72% 82%, hsla(185, 55%, 65%, 0.14), transparent 30rem);
+  }
 }
 
 @utility container {
@@ -124,7 +131,7 @@
 
 @utility text-glow {
   @apply relative;
-  text-shadow: 0 0 10px rgba(167, 139, 250, 0.5);
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
 }
 
 @utility card-hover {
@@ -140,7 +147,7 @@
 
 @utility cosmic-button {
   @apply px-6 py-3 rounded-full bg-primary text-primary-foreground font-medium
-      transition-all duration-300 hover:shadow-[0_0_10px_rgba(139,92,246,0.5)]
+      transition-all duration-300 hover:shadow-[0_0_10px_rgba(56,189,248,0.5)]
       hover:scale-105 active:scale-95;
 }
 
@@ -149,9 +156,150 @@
   box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.4);
 }
 
+@utility light-dot {
+  @apply absolute rounded-full;
+  background: hsla(199, 89%, 48%, 0.34);
+  box-shadow:
+    0 0 18px 4px hsla(199, 89%, 68%, 0.22),
+    0 0 4px 1px hsla(199, 89%, 48%, 0.18);
+}
+
 @utility meteor {
   @apply absolute bg-linear-to-r from-white via-white to-transparent rounded-full;
   box-shadow: 0 0 10px 5px rgba(255, 255, 255, 0.3);
+}
+
+:root:not(.dark) .star {
+  background: hsl(199 89% 48%);
+  box-shadow:
+    0 0 12px 3px hsla(199, 89%, 68%, 0.28),
+    0 0 3px 1px hsla(199, 89%, 48%, 0.18);
+}
+
+:root:not(.dark) .meteor {
+  background: linear-gradient(to right, hsla(199, 89%, 48%, 0.75), hsla(199, 89%, 48%, 0.18), transparent);
+  box-shadow: 0 0 8px 3px hsla(199, 89%, 48%, 0.16);
+}
+
+.daytime-background {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0) 55%),
+    linear-gradient(135deg, #a9d8f5 0%, #d7effa 48%, #fff1d6 100%);
+}
+
+.day-cloud {
+  position: absolute;
+  width: 15rem;
+  height: 4.2rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  filter: blur(0.2px);
+  box-shadow:
+    3.8rem -2.2rem 0 0.2rem rgba(255, 255, 255, 0.72),
+    8rem -1.1rem 0 -0.1rem rgba(255, 255, 255, 0.72);
+  will-change: transform;
+}
+
+.day-cloud-back {
+  opacity: 0.48;
+  transform: scale(0.72);
+}
+
+.day-cloud-front {
+  opacity: 0.82;
+}
+
+.day-cloud-one {
+  left: -14%;
+  top: 18%;
+  animation: cloud-drift-one 48s linear infinite alternate;
+}
+
+.day-cloud-two {
+  right: -18%;
+  top: 35%;
+  animation: cloud-drift-two 58s linear infinite alternate;
+}
+
+.day-cloud-three {
+  left: 8%;
+  top: 68%;
+  animation: cloud-drift-three 64s linear infinite alternate;
+}
+
+.day-cloud-four {
+  right: 4%;
+  top: 58%;
+  animation: cloud-drift-two 52s linear infinite alternate-reverse;
+}
+
+.paper-plane {
+  position: absolute;
+  width: 3.8rem;
+  left: -5rem;
+  top: 28%;
+  opacity: 0.82;
+  animation: plane-fly 18s linear 4s infinite;
+  will-change: transform;
+}
+
+.paper-plane svg {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 3px 3px rgba(61, 91, 124, 0.18));
+}
+
+.paper-plane-trail {
+  position: absolute;
+  width: 9rem;
+  height: 2px;
+  right: 72%;
+  top: 52%;
+  transform: rotate(-9deg);
+  transform-origin: right;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.75));
+  box-shadow: 0 0 6px rgba(255,255,255,0.35);
+}
+
+@keyframes cloud-drift-one {
+  to { transform: translateX(18vw) scale(0.72); }
+}
+
+@keyframes cloud-drift-two {
+  to { transform: translateX(-22vw) scale(0.72); }
+}
+
+@keyframes cloud-drift-three {
+  to { transform: translateX(24vw); }
+}
+
+@keyframes plane-fly {
+  0% { transform: translate(-8vw, 8vh) rotate(-8deg); opacity: 0; }
+  8% { opacity: 0.82; }
+  55% { transform: translate(58vw, -8vh) rotate(5deg); opacity: 0.82; }
+  92% { opacity: 0.82; }
+  100% { transform: translate(112vw, 12vh) rotate(-4deg); opacity: 0; }
+}
+
+@media (max-width: 640px) {
+  .day-cloud {
+    width: 10rem;
+  }
+
+  .paper-plane {
+    width: 3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .day-cloud,
+  .paper-plane {
+    animation: none !important;
+  }
+
+  .paper-plane {
+    left: 76%;
+  }
 }
 
 #root {
