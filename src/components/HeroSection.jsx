@@ -4,29 +4,47 @@ export const HeroSection = () => {
       id="hero"
       className="relative min-h-screen flex flex-col items-center justify-center px-4"
     >
-      <div className="container max-w-4xl mx-auto text-center z-10">
-        <div className="space-y-6">
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
+      <div className="container mx-auto grid max-w-6xl items-center gap-12 z-10 md:grid-cols-[1fr_24rem]">
+        <div className="space-y-6 text-center md:text-left">
+          <p className="text-sm uppercase tracking-[0.3em] text-muted-foreground">
+            Welcome to my portfolio
+          </p>
+          <h1 className="text-5xl md:text-7xl font-bold leading-[0.95] tracking-tight">
             <span className="opacity-0 animate-fade-in-delay-1">Hi, I'm </span>
-            <span className="text-primary opacity-0 animate-fade-in-delay-2">
-              {" "}
-              Edward.  
-            </span>
-            <span className="text-gradient ml-2 opacity-0 animate-fade-in-delay-3">
-              {" "}
-            </span>
+            <span className="block text-primary opacity-0 animate-fade-in-delay-2">Edward.</span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-4">
+          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl opacity-0 animate-fade-in-delay-4">
             I am a computer engineering student at McMaster University. From first-year prototypes to whatever comes next, this is my engineering logbook. Follow along!
           </p>
 
-          <div className="pt-4 opacity-0 animate-fade-in-delay-4">
+          <div className="flex flex-wrap items-center justify-center gap-3 pt-4 opacity-0 animate-fade-in-delay-4 md:justify-start">
             <a href="#projects" className="cosmic-button">
               View My Work
             </a>
+            <a
+              href={`${import.meta.env.BASE_URL}projects/Edward%20Kairui%20Lin%20Resume.pdf`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
+            >
+              View My Resume
+            </a>
+            <a
+              href={`${import.meta.env.BASE_URL}projects/Edward%20Kairui%20Lin%20Resume.pdf`}
+              download
+              className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
+            >
+              Download Resume
+            </a>
           </div>
         </div>
+
+        <img
+          src={`${import.meta.env.BASE_URL}projects/Headshot.JPEG`}
+          alt="Edward Kairui Lin"
+          className="mx-auto aspect-[4/5] w-80 rounded-t-full rounded-b-lg border-4 border-primary/70 object-cover object-[57%_30%] shadow-xl md:w-96"
+        />
       </div>
     </section>
   );
