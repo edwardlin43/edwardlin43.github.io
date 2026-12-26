@@ -57,7 +57,10 @@ export const ProjectsSection = () => {
                   <img 
                     src={project.image}
                     alt={project.title} 
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" 
+                    className={cn(
+                      "w-full h-full object-cover transition-transform duration-500 group-hover:scale-110",
+                      project.slug === "blink-to-brain" && "object-[50%_30%]"
+                    )}
                   />
                 </div>
 

@@ -36,7 +36,11 @@ export const ProjectPage = () => {
           <img
             src={project.image}
             alt={project.title}
-            className="max-h-[32rem] w-full object-cover"
+            className={`w-full object-cover ${
+              project.slug === "blink-to-brain"
+                ? "h-[32rem] object-[50%_30%]"
+                : "max-h-[32rem]"
+            }`}
           />
 
           <div className="p-6 md:p-10">
@@ -114,9 +118,26 @@ export const ProjectPage = () => {
                             ))}
                           </ul>
                           {project.imageSlots?.[index] && (
-                            <div className="mt-5 flex aspect-[16/10] items-center justify-center rounded-md border-2 border-dashed border-border bg-secondary/20 px-4 text-center text-sm text-muted-foreground">
-                              {project.imageSlots[index]}
-                            </div>
+                            typeof project.imageSlots[index] === "string" ? (
+                              <div className="mt-5 flex aspect-[16/10] items-center justify-center rounded-md border-2 border-dashed border-border bg-secondary/20 px-4 text-center text-sm text-muted-foreground">
+                                {project.imageSlots[index]}
+                              </div>
+                            ) : (
+                              <figure className="mt-5">
+                                <img
+                                  src={project.imageSlots[index].src}
+                                  alt={project.imageSlots[index].caption}
+                                  className={`aspect-[16/10] w-full rounded-md object-cover ${
+                                    project.slug === "blink-to-brain"
+                                      ? "object-[50%_30%]"
+                                      : ""
+                                  }`}
+                                />
+                                <figcaption className="mt-2 text-center text-sm text-muted-foreground">
+                                  {project.imageSlots[index].caption}
+                                </figcaption>
+                              </figure>
+                            )
                           )}
                         </div>
                       </details>

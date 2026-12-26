@@ -237,12 +237,15 @@ export const projects = [
     category: "personal projects",
     description:
       "A personal electronics journey from simple LED control to motor actuation and the foundations of an autonomous robot.",
-    image: `${basePath}projects/Blink-to-Brain.svg`,
+    image: `${basePath}projects/H-Bridge-Motor-Driver.JPEG`,
     tags: ["Arduino", "Electronics", "PWM", "Motor Control"],
     imageSlots: [
-      "Image or video placeholder — Session 1",
-      "Image or video placeholder — Session 2",
-      "Image or video placeholder — Session 3",
+      null,
+      null,
+      {
+        src: `${basePath}projects/H-Bridge-Motor-Driver.JPEG`,
+        caption: "TB6612FNG H-Bridge motor-control setup",
+      },
     ],
     timeline: [
       {
