@@ -18,12 +18,12 @@ export const AboutSection = () => {
             </h3>
 
             <p className="text-muted-foreground">
-              Now in my 2nd year of university, I'm leaving first 
+              I'm in my 2nd year of university and finished first 
               year with an 11.4/12 GPA. Outside of the classroom, I have also partaken in technical teams such 
               as the McMaster Chem-E-Car Propulsion Team, working on a car powered by a hydrogen fuel cell.
             </p>
 
-            <p>  
+            <p className="text-muted-foreground">  
               I'm most interested in problems where software meets hardware. When I don't know a tool or language yet, 
               I learn it by building! 
             </p>
@@ -47,8 +47,8 @@ export const AboutSection = () => {
           <div className="grid grid-cols-1 gap-6">
             <div className="gradient-border p-6 card-hover">
                 <div className="flex items-start gap-4">
-                    <div className="p-3 rounded full bg-primary/10">
-                      <Code className="h-6 w-6 text-primary"/>
+                    <div className="p-3 rounded-full bg-primary/10">
+                      <Code className="h-6 w-6 txt-primary"/>
                     </div>
                     <div className="text-left">
                         <h4 className="font-semibold text-lg">Computer Engineering</h4>

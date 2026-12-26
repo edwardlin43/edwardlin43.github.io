@@ -357,7 +357,7 @@ export const projects = [
         heading: "Proposed System",
         paragraphs: [
           "Our proposed solution combines a rover-mounted drilling and extraction mechanism using a motor-driven auger which is then attached with a heating chamber and a cold trap. The motor-driven auger gathers ice-bearing regolith; heating releases water vapor, which the cold trap collects and condenses as ice.",
-          "To sense regolith and help identify where to begin extraction, our solution encorporates a wheel-based sensor that measures the capacitance to detect differences between ice and lunar regolith."
+          "To sense regolith and help identify where to begin extraction, our solution incorporates a wheel-based sensor that measures the capacitance to detect differences between ice and lunar regolith."
         ],
       },
       {

@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { Mail, MapPin, Send } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useToast } from "@/hooks/use-toast";
 import { useState } from "react"
@@ -79,20 +79,6 @@ export const ContactSection = () => {
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
                     edward.lin20098@gmail.com
-                  </a>
-                </div>
-              </div>
-              <div className="flex items-center space-x-4">
-                <div className="p-3 rounded-full bg-primary/10">
-                  <Phone className="h-6 w-6 text-primary"/> {" "}
-                </div>
-                <div>
-                  <h4 className="font-medium"> Phone</h4>
-                  <a 
-                    href="tel:+16479172968" 
-                    className="text-muted-foreground hover:text-primary transition-colors"
-                  >
-                    +1 (647) 917-2968
                   </a>
                 </div>
               </div>
