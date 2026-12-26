@@ -1,5 +1,6 @@
-import { Download, Search } from "lucide-react"
+import { ArrowLeft, Download, Search } from "lucide-react"
 import { useState } from "react"
+import { Link } from "react-router-dom"
 import { StarBackground } from "@/components/StarBackground"
 import { ThemeToggle } from "@/components/ThemeToggle"
 import { cn } from "@/lib/utils"
@@ -55,6 +56,14 @@ export const SchoolNotes = () => {
       <StarBackground />
 
       <main className="relative z-10 mx-auto max-w-6xl px-4 py-16 md:py-16">
+        <Link
+          to="/"
+          className="mb-8 inline-flex items-center gap-2 text-foreground/80 transition-colors hover:text-primary"
+        >
+          <ArrowLeft size={18} />
+          Back to portfolio
+        </Link>
+
         <header className="mb-8 text-center">
           <h1 className="text-3xl font-bold md:text-5xl">Notes and Resources</h1>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
