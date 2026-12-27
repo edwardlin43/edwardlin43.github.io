@@ -22,21 +22,6 @@ export const HeroSection = () => {
             <a href="#projects" className="cosmic-button">
               View My Work
             </a>
-            <a
-              href={`${import.meta.env.BASE_URL}projects/Edward%20Kairui%20Lin%20Resume.pdf`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
-            >
-              View My Resume
-            </a>
-            <a
-              href={`${import.meta.env.BASE_URL}projects/Edward%20Kairui%20Lin%20Resume.pdf`}
-              download
-              className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
-            >
-              Download Resume
-            </a>
           </div>
         </div>
 
