@@ -16,8 +16,8 @@ export const AboutSection = () => {
             </h3>
 
             <p className="text-muted-foreground">
-              I'm in my 2nd year of university and finished first 
-              year with an 11.4/12 GPA. Outside of the classroom, I have also partaken in technical teams such 
+              I'm in second year and finished first year with an 11.4/12 GPA.
+              Outside of the classroom, I have also partaken in technical teams such 
               as the McMaster Chem-E-Car Propulsion Team, working on a car powered by a hydrogen fuel cell.
             </p>
 
@@ -38,7 +38,7 @@ export const AboutSection = () => {
             <div className="gradient-border p-6 card-hover">
                 <div className="flex items-start gap-4">
                     <div className="p-3 rounded-full bg-primary/10">
-                      <Code className="h-6 w-6 txt-primary"/>
+                      <Code className="h-6 w-6 text-primary"/>
                     </div>
                     <div className="text-left">
                         <h4 className="font-semibold text-lg">Computer Engineering</h4>
@@ -50,7 +50,7 @@ export const AboutSection = () => {
             </div>
             <div className="gradient-border p-6 card-hover">
                 <div className="flex items-start gap-4">
-                    <div className="p-3 rounded full bg-primary/10">
+                    <div className="p-3 rounded-full bg-primary/10">
                       <User className="h-6 w-6 text-primary"/>
                     </div>
                     <div className="text-left">
@@ -64,7 +64,7 @@ export const AboutSection = () => {
             </div>
             <div className="gradient-border p-6 card-hover">
                 <div className="flex items-start gap-4">
-                    <div className="p-3 rounded full bg-primary/10">
+                    <div className="p-3 rounded-full bg-primary/10">
                       <Briefcase className="h-6 w-6 text-primary"/>
                     </div>
                     <div className="text-left">

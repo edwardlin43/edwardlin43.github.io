@@ -34,9 +34,11 @@ export const ContactSection = () => {
     const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent("edward.lin20098@gmail.com")}&su=${subject}&body=${body}`;
     const mailtoUrl = `mailto:edward.lin20098@gmail.com?subject=${subject}&body=${body}`;
 
-    const gmailWindow = window.open(gmailUrl, "_blank", "noopener,noreferrer");
+    const gmailWindow = window.open(gmailUrl, "_blank");
 
-    if (!gmailWindow) {
+    if (gmailWindow) {
+      gmailWindow.opener = null;
+    } else {
       window.location.href = mailtoUrl;
     }
 
