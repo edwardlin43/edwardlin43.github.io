@@ -1,5 +1,4 @@
 import { Navbar } from "../components/Navbar";
-import {ThemeToggle} from "../components/ThemeToggle";
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { StarBackground } from "@/components/StarBackground";
@@ -14,18 +13,16 @@ export const Home = () => {
     const location = useLocation();
 
     useEffect(() => {
-      if (location.hash === "#projects") {
-        const projectsSection = document.getElementById("projects");
-        if (projectsSection) {
-          projectsSection.scrollIntoView({ behavior: "auto", block: "start" });
-        }
+      if (!location.hash) return;
+
+      const section = document.getElementById(location.hash.slice(1));
+      if (section) {
+        section.scrollIntoView({ behavior: "auto", block: "start" });
       }
-    }, [location.hash]);
+    }, [location.hash, location.pathname]);
 
     return (
         <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
-          {/*Theme Toggle */}
-          <ThemeToggle />
           {/*Background Effects */}
           <StarBackground /> 
 

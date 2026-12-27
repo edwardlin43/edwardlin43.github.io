@@ -2,7 +2,7 @@ import { ArrowLeft, ExternalLink } from "lucide-react"
 import { useEffect } from "react"
 import { Link, useParams } from "react-router-dom"
 import { StarBackground } from "@/components/StarBackground"
-import { ThemeToggle } from "@/components/ThemeToggle"
+import { Navbar } from "@/components/Navbar"
 import { projects } from "@/data/projects"
 import { NotFound } from "./NotFound"
 
@@ -20,7 +20,7 @@ export const ProjectPage = () => {
 
   return (
     <div className="relative min-h-screen overflow-x-hidden bg-background text-foreground">
-      <ThemeToggle />
+      <Navbar />
       <StarBackground />
 
       <main className="relative z-10 mx-auto max-w-5xl px-4 py-16 text-left md:py-24">

@@ -2,10 +2,10 @@ export const HeroSection = () => {
   return ( 
     <section 
       id="hero"
-      className="relative min-h-screen flex flex-col items-center justify-center px-4"
+      className="relative min-h-screen flex flex-col items-center justify-center px-4 pt-24 pb-12 md:pt-28"
     >
-      <div className="container mx-auto grid max-w-6xl items-center gap-12 z-10 md:grid-cols-[1fr_24rem]">
-        <div className="space-y-6 text-center md:text-left">
+      <div className="container mx-auto grid max-w-6xl items-center gap-10 z-10 md:grid-cols-[1fr_24rem]">
+        <div className="space-y-5 text-center md:space-y-6 md:text-left">
           <p className="text-sm uppercase tracking-[0.3em] text-muted-foreground">
             Welcome to my portfolio
           </p>
@@ -43,7 +43,7 @@ export const HeroSection = () => {
         <img
           src={`${import.meta.env.BASE_URL}projects/Headshot.JPEG`}
           alt="Edward Kairui Lin"
-          className="mx-auto aspect-[4/5] w-80 rounded-2xl border-4 border-primary/70 object-cover object-[57%_30%] shadow-xl md:w-96"
+          className="mx-auto aspect-[4/5] w-72 rounded-2xl border-4 border-primary/70 object-cover object-[57%_30%] shadow-xl md:w-96"
         />
       </div>
     </section>

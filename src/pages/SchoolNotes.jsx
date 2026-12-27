@@ -2,7 +2,6 @@ import { ArrowLeft, Download, Search } from "lucide-react"
 import { useState } from "react"
 import { Link } from "react-router-dom"
 import { StarBackground } from "@/components/StarBackground"
-import { ThemeToggle } from "@/components/ThemeToggle"
 import { Navbar } from "@/components/Navbar"
 import { cn } from "@/lib/utils"
 
@@ -53,7 +52,6 @@ export const SchoolNotes = () => {
 
   return (
     <div className="relative min-h-screen overflow-x-hidden bg-background text-foreground">
-      <ThemeToggle />
       <Navbar />
       <StarBackground />
 

@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ThemeToggle } from "./ThemeToggle";
 
 const navItems = [
@@ -18,6 +18,9 @@ export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const mobileMenuRef = useRef(null);
+  const location = useLocation();
+  const portfolioHref = (href) =>
+    location.pathname === "/" ? href : `/${href}`;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -59,11 +62,11 @@ export const Navbar = () => {
         </a>
 
         {/* desktop nav */}
-        <div className="hidden md:flex space-x-8">
+        <div className="hidden md:flex items-center space-x-8">
           {navItems.map((item, key) => (
             <a 
               key={key} 
-              href={item.href} 
+              href={portfolioHref(item.href)}
               className="text-foreground/80 hover:text-primary transition-colors duration-300"
             >
               {item.name}
@@ -75,6 +78,7 @@ export const Navbar = () => {
           >
             {notesItem.name}
           </Link>
+          <ThemeToggle inNavbar />
         </div>
 
         {/* mobile nav */}
@@ -104,7 +108,7 @@ export const Navbar = () => {
             {navItems.map((item, key) => (
               <a 
                 key={key} 
-                href={item.href} 
+                href={portfolioHref(item.href)}
                 className="text-foreground/80 hover:text-primary transition-colors duration-300"
                 onClick={() => setIsMenuOpen(false)}
               >
