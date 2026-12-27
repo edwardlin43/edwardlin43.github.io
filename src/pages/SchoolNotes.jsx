@@ -3,6 +3,7 @@ import { useState } from "react"
 import { Link } from "react-router-dom"
 import { StarBackground } from "@/components/StarBackground"
 import { ThemeToggle } from "@/components/ThemeToggle"
+import { Navbar } from "@/components/Navbar"
 import { cn } from "@/lib/utils"
 
 const filters = [
@@ -53,6 +54,7 @@ export const SchoolNotes = () => {
   return (
     <div className="relative min-h-screen overflow-x-hidden bg-background text-foreground">
       <ThemeToggle />
+      <Navbar />
       <StarBackground />
 
       <main className="relative z-10 mx-auto max-w-6xl px-4 py-16 md:py-16">

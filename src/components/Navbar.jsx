@@ -1,7 +1,8 @@
 import { cn } from "@/lib/utils";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Link } from "react-router-dom";
+import { ThemeToggle } from "./ThemeToggle";
 
 const navItems = [
     {name: "Home", href: "#hero"},
@@ -16,6 +17,7 @@ const notesItem = { name: "Notes and Resources", to: "/school-notes" };
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const mobileMenuRef = useRef(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -25,14 +27,28 @@ export const Navbar = () => {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
     },[]);
+
+  useEffect(() => {
+    if (isMenuOpen) {
+      document.body.style.overflow = "hidden";
+      if (mobileMenuRef.current) mobileMenuRef.current.scrollTop = 0;
+    } else {
+      document.body.style.overflow = "";
+    }
+
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [isMenuOpen]);
+
   return (
     <nav 
       className={cn(
-        "fixed w-full z-40 transition-all duration-300", 
+        "fixed w-full z-[70] transition-all duration-300", 
         isScrolled ? "py-3 bg-background/80 backdrop-blur-md shadow-xs" : "py-5"
         )} 
     >
-      <div className="container flex items-center justify-between">
+      <div className="container relative z-[80] flex items-center justify-between">
         <a 
           className="text-xl font-bold text-primary flex items-center"
           href="#hero" 
@@ -63,24 +79,28 @@ export const Navbar = () => {
 
         {/* mobile nav */}
         
-        <button 
-          onClick={() => setIsMenuOpen((prev) => !prev)}
-          className="md:hidden p-2 text-foreground z-50"
-          aria-label={isMenuOpen ? "Close Menu" : "Open Menu"}
-        >
-          {isMenuOpen ? <X size={24} /> : <Menu size={24} />}{" "}
-        </button>
+        <div className="flex items-center gap-1 md:hidden">
+          <ThemeToggle inNavbar />
+          <button 
+            onClick={() => setIsMenuOpen((prev) => !prev)}
+            className="p-2 text-foreground"
+            aria-label={isMenuOpen ? "Close Menu" : "Open Menu"}
+          >
+            {isMenuOpen ? <X size={24} /> : <Menu size={24} />}{" "}
+          </button>
+        </div>
 
         <div 
+          ref={mobileMenuRef}
           className={cn(
-            "fixed inset-0 bg-background/95 backdrop-blur-md z-40 flex flex-col items-center justify-center",
-            "transition-all duration-300 md:hidden",
+            "fixed inset-0 z-[60] h-[100dvh] overflow-y-auto bg-background md:hidden",
+            "transition-opacity duration-300",
             isMenuOpen 
               ? "opacity-100 pointer-events-auto" 
               : "opacity-0 pointer-events-none"
             )}
         >
-          <div className="flex flex-col space-y-8 text-xl">
+          <div className="flex min-h-[100dvh] flex-col items-center justify-center gap-6 px-6 py-24 text-xl">
             {navItems.map((item, key) => (
               <a 
                 key={key} 

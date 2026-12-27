@@ -2,7 +2,7 @@ import {Moon, Sun} from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 
-export const ThemeToggle = () => {
+export const ThemeToggle = ({ inNavbar = false }) => {
     const [isDarkMode, setIsDarkMode] = useState(() =>
         localStorage.getItem("theme") === "dark"
     );
@@ -21,9 +21,11 @@ export const ThemeToggle = () => {
 
     return (
       <button onClick={toggleTheme} className={cn(
-        "fixed max-sm:hidden top-5 right-5 z-50 p-2 rounded-full transition-colors duration-300",
+        inNavbar
+          ? "p-2 rounded-full transition-colors duration-300"
+          : "fixed top-5 right-5 z-[90] max-sm:hidden p-2 rounded-full transition-colors duration-300",
         "focus:outline-hidden"
-      )}>
+      )} aria-label={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}>
         {" "}
         {isDarkMode ? (
             <Sun className="h-6 w-6 text-yellow-300" /> 
