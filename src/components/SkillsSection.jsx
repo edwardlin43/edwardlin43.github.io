@@ -19,7 +19,8 @@ const skills = [
     { name: "Quartus", level: 100, category: "technical skills" },
     { name: "PSpice", level: 100, category: "technical skills" },
     { name: "AD3 (Digilent Analog Discovery 3) with WaveForms", level: 100, category: "technical skills" },
-    { name: "SolidWorks", level: 100, category: "technical skills" },
+    { name: "Verilog", level: 100, category: "technical skills" },
+    { name: "VHDL", level: 100, category: "technical skills" },
 
 
 
