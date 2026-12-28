@@ -15,6 +15,11 @@ const skills = [
     { name: "VS Code", level: 100, category: "technical skills" },
     { name: "Git/Github", level: 100, category: "technical skills" },
     { name: "JavaScript", level: 100, category: "technical skills" },
+    { name: "C", level: 100, category: "technical skills" },
+    { name: "Quartus", level: 100, category: "technical skills" },
+    { name: "PSpice", level: 100, category: "technical skills" },
+    { name: "AD3 (Digilent Analog Discovery 3) with WaveForms", level: 100, category: "technical skills" },
+    { name: "SolidWorks", level: 100, category: "technical skills" },
 
 
 
