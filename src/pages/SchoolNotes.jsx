@@ -263,7 +263,6 @@ export const SchoolNotes = () => {
                           <span>Download Resources</span>
                         </a>
                       </div>
-                      <span className="mt-2 block text-right text-[10px] text-muted-foreground">PDF</span>
                     </div>
                   ) : (
                     <div className="mt-4 flex items-center gap-2 border-t border-border/60 pt-3 text-[11px] text-muted-foreground">
