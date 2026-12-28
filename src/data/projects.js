@@ -7,15 +7,15 @@ export const projects = [
     category: "clubs and teams",
     description:
       "Designed and tested a hydrogen fuel-cell car with a turbidity-based stopping system and rack-and-pinion steering.",
-    image: `${basePath}projects/Chem-E-Car.jpg`,
+    image: `${basePath}projects/chem-e-car/Chem-E-Car.jpg`,
     tags: ["ChemEng", "Club", "McMaster"],
     gallery: [
       {
-        image: `${basePath}projects/Chem-E-Car-Front.png`,
+        image: `${basePath}projects/chem-e-car/Chem-E-Car-Front.png`,
         caption: "Front view of the Chem-E-Car at the regional competition.",
       },
       {
-        image: `${basePath}projects/Chem-E-Car-Rear.png`,
+        image: `${basePath}projects/chem-e-car/Chem-E-Car-Rear.png`,
         caption: "Rear view of the Chem-E-Car at the regional competition.",
       },
     ],
@@ -61,11 +61,11 @@ export const projects = [
     category: "course work",
     description:
       "Designed, developed, and tested a lightweight, high-precision end-effector for the Quanser Q-Arm to automate warehouse package handling",
-    image: `${basePath}projects/End-Effector.png`,
+    image: `${basePath}projects/robotic-arm-end-effector/End-Effector.png`,
     tags: ["CAD", "Python", "McMaster"],
     gallery: [
       {
-        image: `${basePath}projects/End-Effector.png`,
+        image: `${basePath}projects/robotic-arm-end-effector/End-Effector.png`,
         caption: "Final CAD design for the end-effector mechanism.",
       },
       {
@@ -145,43 +145,43 @@ export const projects = [
     category: "course work",
     description:
       "Designed and iterated a wheelchair-compatible storage system for a client with limited dexterity.",
-    image: `${basePath}projects/Storage-Apparatus-Isometric.png`,
+    image: `${basePath}projects/accessible-storage-apparatus/Storage-Apparatus-Isometric.png`,
     tags: ["Design", "Prototyping", "Accessibility", "McMaster"],
     gallery: [
       {
-        image: `${basePath}projects/Storage-Apparatus-Isometric.png`,
+        image: `${basePath}projects/accessible-storage-apparatus/Storage-Apparatus-Isometric.png`,
         caption: "Final Project Isometric View",
       },
       {
-        image: `${basePath}projects/Storage-Apparatus-Mind-Map.png`,
+        image: `${basePath}projects/accessible-storage-apparatus/Storage-Apparatus-Mind-Map.png`,
         caption: "Mind Map",
       },
       {
-        image: `${basePath}projects/Storage-Apparatus-Dimensioned-Drawing.png`,
+        image: `${basePath}projects/accessible-storage-apparatus/Storage-Apparatus-Dimensioned-Drawing.png`,
         caption: "Final Prototype Dimensioned Drawing",
       },
       {
-        image: `${basePath}projects/Storage-Apparatus-Initial-Concept-Sketch.png`,
+        image: `${basePath}projects/accessible-storage-apparatus/Storage-Apparatus-Initial-Concept-Sketch.png`,
         caption: "Initial Concept Sketch",
       },
       {
-        image: `${basePath}projects/Storage-Apparatus-Initial-Concept-Sketch-1.png`,
+        image: `${basePath}projects/accessible-storage-apparatus/Storage-Apparatus-Initial-Concept-Sketch-1.png`,
         caption: "Initial Concept Sketch",
       },
       {
-        image: `${basePath}projects/Storage-Apparatus-Initial-Concept-Sketch-2.png`,
+        image: `${basePath}projects/accessible-storage-apparatus/Storage-Apparatus-Initial-Concept-Sketch-2.png`,
         caption: "Initial Concept Sketch",
       },
       {
-        image: `${basePath}projects/Storage-Apparatus-Initial-Prototype.png`,
+        image: `${basePath}projects/accessible-storage-apparatus/Storage-Apparatus-Initial-Prototype.png`,
         caption: "Initial Prototype",
       },
       {
-        image: `${basePath}projects/Storage-Apparatus-Refined-Prototype.png`,
+        image: `${basePath}projects/accessible-storage-apparatus/Storage-Apparatus-Refined-Prototype.png`,
         caption: "Refined Prototype",
       },
       {
-        image: `${basePath}projects/Storage-Apparatus-Top-View.png`,
+        image: `${basePath}projects/accessible-storage-apparatus/Storage-Apparatus-Top-View.png`,
         caption: "Final Prototype Top View",
       },
     ],
@@ -237,13 +237,13 @@ export const projects = [
     category: "personal projects",
     description:
       "A personal electronics journey from simple LED control to motor actuation and the foundations of an autonomous robot.",
-    image: `${basePath}projects/H-Bridge-Motor-Driver.JPEG`,
+    image: `${basePath}projects/blink-to-brain/H-Bridge-Motor-Driver.JPEG`,
     tags: ["Arduino", "Electronics", "PWM", "Motor Control"],
     imageSlots: [
       null,
       null,
       {
-        src: `${basePath}projects/H-Bridge-Motor-Driver.JPEG`,
+        src: `${basePath}projects/blink-to-brain/H-Bridge-Motor-Driver.JPEG`,
         caption: "TB6612FNG H-Bridge motor-control setup",
       },
     ],
@@ -300,36 +300,36 @@ export const projects = [
     category: "personal projects",
     description:
       "A rover-based concept for extracting water from lunar ice by drilling, heating ice-bearing regolith, and capturing the resulting vapor.",
-    image: `${basePath}projects/Lunar-Ice-Rover-Front.png`,
+    image: `${basePath}projects/lunar-ice-recovery-rover/Lunar-Ice-Rover-Front.png`,
     tags: ["CAD", "Arduino", "MEC", "McMaster"],
     gallery: [
       {
-        image: `${basePath}projects/Lunar-Ice-Rover-Front.png`,
+        image: `${basePath}projects/lunar-ice-recovery-rover/Lunar-Ice-Rover-Front.png`,
         caption: "Lunar Ice Recovery Rover CAD Model Prototype - Front View.",
       },
       {
-        image: `${basePath}projects/Lunar-Ice-Rover-Back.png`,
+        image: `${basePath}projects/lunar-ice-recovery-rover/Lunar-Ice-Rover-Back.png`,
         caption: "Lunar Ice Recovery Rover CAD Model Prototype - Rear View.",
       },
       {
-        image: `${basePath}projects/MPI-1.png`,
+        image: `${basePath}projects/lunar-ice-recovery-rover/MPI-1.png`,
         caption: "MPI for Drill Material Selection",
       },
       {
-        image: `${basePath}projects/MPI-2.png`,
+        image: `${basePath}projects/lunar-ice-recovery-rover/MPI-2.png`,
         caption: "MPI for Heating Chamber Material Selection",
       },
       {
-        image: `${basePath}projects/MEC-Presentation.png`,
+        image: `${basePath}projects/lunar-ice-recovery-rover/MEC-Presentation.png`,
         caption: "MEC Project Presentation.",
       },
       {
-        image: `${basePath}projects/Flare-Photo-1.JPG`,
+        image: `${basePath}projects/lunar-ice-recovery-rover/Flare-Photo-1.JPG`,
         caption: "The MEC Team with Flare",
       },
     ],
     video: {
-      src: `${basePath}projects/MEC-Demo-Vid.mp4`,
+      src: `${basePath}projects/lunar-ice-recovery-rover/MEC-Demo-Vid.mp4`,
       caption: "Prototype Demonstration of the Lunar Ice Recovery Rover Concept.",
     },
     resources: [

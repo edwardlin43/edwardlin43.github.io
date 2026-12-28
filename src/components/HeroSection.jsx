@@ -26,7 +26,7 @@ export const HeroSection = () => {
         </div>
 
         <img
-          src={`${import.meta.env.BASE_URL}projects/Headshot.JPEG`}
+          src={`${import.meta.env.BASE_URL}projects/headshot/Headshot.JPEG`}
           alt="Edward Kairui Lin"
           className="mx-auto aspect-[4/5] w-72 rounded-2xl border-4 border-primary/70 object-cover object-[57%_30%] shadow-xl md:w-96"
         />
